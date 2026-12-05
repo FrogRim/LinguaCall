@@ -1,6 +1,6 @@
 # LinguaCall
 
-실시간 AI 회화 연습을 위한 WebRTC 기반 언어 학습 MVP입니다. 핵심은 “음성으로 대화한다”가 아니라, 실제 회화처럼 턴을 제어하고 대화 이후 학습 리포트까지 이어지는 제품 흐름을 검증하는 것이었습니다.
+실시간 AI 회화 연습을 위한 WebRTC 기반 언어 학습 MVP입니다(개인 프로젝트, 2026.03 – 2026.04). 핵심은 “음성으로 대화한다”가 아니라, 실제 회화처럼 턴을 제어하고 대화 이후 학습 리포트까지 이어지는 제품 흐름을 검증하는 것이었습니다.
 
 > Portfolio position: realtime AI product engineering, browser voice UX, launch-oriented backend/worker/deploy pipeline.
 
@@ -61,19 +61,19 @@ flowchart LR
 | --- | --- |
 | Frontend | React, TypeScript, Vite, Tailwind CSS |
 | Realtime voice | WebRTC, OpenAI Realtime API |
-| Backend | Node.js, TypeScript, API server, worker process |
-| Auth/Data | Supabase Auth, Supabase Postgres |
+| Backend | Node.js, TypeScript, Express API server, worker process |
+| Auth/Data | Supabase Auth, PostgreSQL (Supabase) |
 | Deploy | Docker Compose, Caddy, VPS |
 | Billing | Toss sandbox flow |
 
 ## Repository Map
 
 ```text
-apps/       web, api, worker
-packages/   shared packages
-infra/      Docker/Caddy/deploy configuration
-docs/       product and engineering notes
-scripts/    launch smoke and validation scripts
+Desktop/LinguaCall/apps/       web, api, worker
+Desktop/LinguaCall/packages/   shared packages
+Desktop/LinguaCall/infra/      Docker/Caddy/deploy configuration
+Desktop/LinguaCall/docs/       product and engineering notes
+Desktop/LinguaCall/scripts/    launch smoke and validation scripts
 ```
 
 ## Run Locally
@@ -116,4 +116,4 @@ Environment values are intentionally not committed. Use local `.env` / deploymen
 
 ## Status
 
-MVP launch path is ready for real-user testing and hardening. Remaining work is product iteration, monitoring, public demo capture, and production launch validation.
+Built as an MVP in 2026.03 – 2026.04 and not under active development. The launch path was prepared for real-user testing; monitoring, public demo capture, and production launch validation were not done.
